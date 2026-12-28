@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>After Hours Studio</title>
+<meta name="description" content="Personal home page of After Hours Studio, apps and games made as a hobby. Full-screen slides for the studio name, an introduction, the story of the name and what the maker does now morph into each other, then a sliding row of project panels with the game Crab Tower, its play button and its policies. It looks like bold printed posters: huge letters, flat shapes and a running ticker.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Big+Shoulders+Display:wght@900&display=swap">
+<style>
+/* Crab Pixel: the game's own lettering */
+@font-face{font-family:"Crab Pixel";src:url(data:font/ttf;base64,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) format("truetype")}
+/* ---------- themes: one block per project, plus the plain page ---------- */
+:root{color-scheme:light;--sky:#fff0d2;--bg:var(--sky);--ink:#121212;--soft:#383838;--btn:#121212;--onbtn:#fff;--r:8px;--pr:10px;--head:"Big Shoulders Display","Arial Narrow",sans-serif;--hw:900;--hs:1;--ls:-.015em;--body:"Archivo",system-ui,sans-serif;--cut:none;--case:none}
+.crab{--bg:#5cc4c6;--ink:#2a1424;--soft:#2a1424;--btn:#cf2b27;--onbtn:#fff;--r:0;--pr:0;--head:"Crab Pixel","Courier New",monospace;--hw:400;--hs:1;--ls:0;--body:"Crab Pixel","Courier New",monospace}
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:var(--ink);background:var(--sky);font:500 18px/1.45 var(--body);cursor:default;transition:color .3s;overflow-x:clip}
+#base,.wash{position:fixed;inset:0;z-index:-1;background-color:var(--bg)}
+.crab.pat{background-image:url(crab-sky.png);background-size:auto 100%;image-rendering:pixelated}
+/* the game's outlined title and chunky pixel buttons */
+.crab body{font-size:20px;font-synthesis:none}
+.crab h1{color:#fff;text-shadow:.055em 0 var(--ink),-.055em 0 var(--ink),0 .055em var(--ink),0 -.055em var(--ink),.055em .055em var(--ink),-.055em .055em var(--ink),.055em -.055em var(--ink),-.055em -.055em var(--ink),0 .12em var(--ink)}
+.crab #play,.crab .tag,.get>*{box-shadow:0 -4px 0 #2a1424,0 4px 0 #2a1424,-4px 0 0 #2a1424,4px 0 0 #2a1424,inset 0 -4px 0 #0003}
+.crab .tag{background:#fff3d9;color:#2a1424;font-size:20px;font-weight:400}
+.crab .panel{outline:4px solid #2a1424;outline-offset:0}
+.crab .empty{outline:4px solid #2a1424}
+header,.intro,.panels{width:100%;padding-inline:max(3.4vw,16px)}
+[hidden]{display:none!important}
+header{min-height:82px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+header b{font:var(--hw) 21px/1.2 var(--head)}
+#play{display:flex;align-items:center;text-decoration:none;min-height:46px;padding:8px 18px;border:0;border-radius:var(--r);clip-path:var(--cut);background:var(--btn);color:var(--onbtn);font:inherit;font-weight:600;transition:background .3s,color .3s,border-radius .3s}
+.intro{padding-block:clamp(8px,2vh,26px) clamp(20px,3.4vh,36px)}
+h1{margin:0;height:1.05em;font-size:clamp(38px,5.8vw,88px);line-height:1.05;font-family:var(--head);font-weight:var(--hw);letter-spacing:var(--ls);white-space:nowrap}
+h1 span{display:inline-block;font-size:calc(1em*var(--hs));text-transform:var(--case)}
+
+.panels{--w:min(76vw,1240px);--gap:18px;position:relative;flex:1;--side:0;min-height:400px;margin:0;list-style:none;container-type:inline-size;overflow-x:clip;touch-action:pan-y}
+.panels li{position:absolute;top:4px;bottom:max(2.6vw,20px);left:50%;width:var(--w);display:flex;transform:translateX(calc(-50% + var(--side)*(100cqw - var(--w))/2 + var(--o)*(var(--w) + var(--gap)))) scaleY(var(--z,1));transition:transform .85s cubic-bezier(.65,0,.15,1)}
+.panel{position:relative;flex:1;overflow:hidden;padding:0;border:0;text-align:left;border-radius:var(--pr);background:#eee;color:#fff;cursor:inherit;transition:border-radius .4s}
+
+.panel:focus-visible,#play:focus-visible,.ctl button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.shot{position:absolute;left:50%;top:50%;width:max(900px,100%);height:max(430px,100%);transform:translate(-50%,-50%)}
+/* the open panel keeps drifting, so the page never sits still */
+.on .shot{animation:drift 5.2s linear both}
+@keyframes drift{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(-50%,-53%) scale(1.09)}}
+.time{position:absolute;left:0;right:0;bottom:0;height:5px;background:#fff;transform:scaleX(0);transform-origin:0 50%}
+.auto .on .time{animation:time 5s linear both}
+@keyframes time{to{transform:scaleX(1)}}
+.hold .on .time,.hold .on .shot{animation-play-state:paused}
+.bio{margin:0;text-wrap:balance;color:var(--soft)}
+.line{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:8px}
+.ctl{flex:none;display:flex;gap:20px}
+.ctl button{min-height:44px;padding:4px 0;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.tag{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);padding:9px 15px;background:#fff;color:#121212;border-radius:var(--r);clip-path:var(--cut);font:600 17px/1.25 var(--body);transition:border-radius .3s}
+.who{position:absolute;left:26px;bottom:22px;display:grid;gap:10px}
+.logo{width:192px;height:186px;image-rendering:pixelated}
+.about{color:#fff;font:400 20px/1.2 "Crab Pixel","Courier New",monospace;white-space:nowrap;text-shadow:2px 0 #2a1424,-2px 0 #2a1424,0 2px #2a1424,0 -2px #2a1424,2px 2px #2a1424,-2px 2px #2a1424,2px -2px #2a1424,-2px -2px #2a1424,0 4px #2a1424}
+.tag small{display:block;font-size:.86em;font-weight:400}
+.ghost div{flex:1;border:2px dashed #5c5c5c;border-radius:var(--pr);transition:border-radius .4s}.crab .ghost div{border:4px dashed #2a1424}
+/* the next project: a building site */
+.empty{position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden;padding:34px 26px 22px;border-radius:var(--pr);background:#ffe89f;color:#121212;transition:border-radius .4s,background-color .35s}
+/* solid until the mouse is on this panel; then it turns see-through and shows the blueprint behind it */
+.next::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:var(--pr);opacity:0;transition:opacity .35s;background:repeating-linear-gradient(#2f6fd066 0 2px,transparent 2px 120px),repeating-linear-gradient(90deg,#2f6fd066 0 2px,transparent 2px 120px),repeating-linear-gradient(#2f6fd033 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,#2f6fd033 0 1px,transparent 1px 24px),#dfebff}
+.next:hover::before{opacity:1}.next:hover .empty{background-color:#ffd23f40}
+.empty::before{content:"";position:absolute;inset:0 0 auto;height:16px;background:repeating-linear-gradient(-45deg,#121212 0 16px,#ffd23f 16px 32px)}
+.empty .time{background:#121212}
+.empty svg{flex:1;min-height:0;width:100%;fill:none;stroke:#121212;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.empty svg circle,.empty .fill{fill:#121212}.empty svg circle{stroke:none}.empty .thin{stroke-width:2.5}
+.empty .glass,.empty .head{fill:#fff}.empty .hat{fill:#ffd23f}.empty .cone{fill:#ff7a2f}
+.empty svg .spot{fill:none;stroke:#121212;stroke-width:3;stroke-dasharray:7 9}.empty svg .q{fill:#121212;stroke:none;font:700 36px var(--body);text-anchor:middle}
+/* nearly there, nearly there, and back again */
+.trolley{transform:translateX(360px);animation:carry 11s ease-in-out infinite}
+.swing{transform-origin:0 64px;animation:swing 2.2s ease-in-out infinite alternate}
+@keyframes carry{0%,8%{transform:translateX(215px)}40%{transform:translateX(400px)}50%{transform:translateX(370px)}66%,76%{transform:translateX(440px)}100%{transform:translateX(215px)}}
+@keyframes swing{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+.empty p{margin:14px 0 0;font-size:17px;line-height:1.3}.empty b{display:block;font:var(--hw) 28px/1.2 var(--head)}
+
+/* ---------- stand-in screenshots: replace each .shot with <img class="shot" src="..."> ---------- */
+img.shot{width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+.get{position:absolute;right:20px;bottom:22px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:16px;opacity:0;visibility:hidden;transition:opacity .4s .3s}
+.on .get{opacity:1;visibility:visible}
+.get>*{min-height:44px;display:flex;align-items:center;padding:6px 16px;background:#cf2b27;color:#fff;font:400 20px/1.1 "Crab Pixel","Courier New",monospace;text-decoration:none}
+.get>*+*{background:#fff3d9;color:#2a1424}
+.get a{cursor:default}.get a:hover{filter:brightness(1.12)}.get a:focus-visible{outline:3px solid #fff;outline-offset:6px}
+
+@media(max-width:760px){
+header{padding-block:12px}header b{font-size:18px;white-space:nowrap}#play{font-size:16px;padding-inline:14px}
+.intro{padding-block:10px 16px}
+h1{font-size:clamp(38px,12.6vw,84px);height:2.1em;white-space:normal}h1 span{line-height:1.05;max-width:7.2em}
+.line{align-items:start}.line{flex-direction:column;gap:4px}
+.panels{--w:84vw;--gap:12px;flex:none;height:max(330px,min(98vw,50svh));min-height:0;margin-block:auto}
+}
+@media(max-width:760px){.who{left:14px;bottom:16px;gap:6px}.logo{width:128px;height:124px}.empty{padding:24px 14px 16px}.empty p{font-size:15px;margin-top:8px}.empty b{font-size:22px}.about{font-size:16px}.get{right:14px;left:14px;top:14px;bottom:auto;justify-content:flex-start;gap:14px}.get>*{font-size:18px;padding:6px 12px}.crab body{font-size:18px}.crab h1{--hs:.98}}
+/* tablets: the game's title and line sit above the buttons, not behind them */
+@media(min-width:761px) and (max-width:1160px){.who{bottom:88px}}
+/* footer and legal pages */
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;width:100%;padding:0 max(3.4vw,16px) 10px;font-size:16px;line-height:44px}
+footer nav{display:flex;gap:22px}footer a{display:block}
+footer a,#papers a{color:inherit;cursor:default;text-underline-offset:4px}footer a:focus-visible,#papers a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.reading .intro,.reading .panels{display:none}
+#papers{flex:1;width:100%;max-width:calc(720px + 2*max(3.4vw,16px));padding:0 max(3.4vw,16px) 56px;font-size:17px;line-height:1.6}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 36px}
+.tabs a{padding:9px 14px;border:1.5px solid #121212;border-radius:8px;text-decoration:none;font-size:16px;line-height:1.4}#papers .tabs a[aria-current]{background:#121212;color:#fff}
+#papers h2{margin:0;font-size:36px;line-height:1.12;letter-spacing:-.025em}#papers h2.part{margin-top:44px;font-size:26px}
+#papers h3{margin:26px 0 4px;font-size:19px;line-height:1.3}#papers p{margin:0 0 10px;color:#333}#papers .date{margin-top:8px;color:#5c5c5c}
+.projects{margin:0 0 10px;padding-left:20px}
+/* a project's own policies, in a window inside its panel; the colours belong to the project */
+[data-t=crab] .win{--paper:#fff3d9;--type:#2a1424;--top:#cf2b27;--topink:#fff;--edge:4px solid #2a1424;--font:"Crab Pixel","Courier New",monospace}
+.get .rules{background:#fff3d9;color:#2a1424}
+.win{position:absolute;z-index:2;inset:24px clamp(24px,7%,90px);display:flex;flex-direction:column;background:var(--paper);color:var(--type);border:var(--edge);outline:0;font:500 17px/1.6 "Archivo",system-ui,sans-serif}
+.bar{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:6px 16px;background:var(--top);color:var(--topink);border-bottom:var(--edge);font:400 20px/1.2 var(--font)}
+.bar b{font-weight:400}.bar nav{display:flex;gap:18px;margin-right:auto}
+.bar a{display:flex;align-items:center;min-height:44px;color:inherit;cursor:default;text-decoration:none}.bar a:hover,.bar a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.bar a:focus-visible{outline:3px solid currentColor}.page:focus-visible{outline:3px solid var(--top);outline-offset:-3px}
+.page{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:22px 24px 28px}
+.page article{max-width:680px}.page a{color:inherit;cursor:default;text-underline-offset:4px}
+.page h2{margin:0;font:400 30px/1.15 var(--font)}.page h2.part{margin-top:34px;font-size:24px}
+.page h3{margin:22px 0 2px;font-size:18px;line-height:1.3}.page p{margin:0 0 8px}
+.open .on .time,.open .on .shot{animation-play-state:paused}
+@media(max-width:760px){.win{inset:6px;font-size:16px}.bar{padding:2px 12px;gap:0 16px;font-size:18px}.bar b{display:none}.page{padding:16px 14px 20px}.page h2{font-size:24px}.open .panels{height:max(420px,68svh)}}
+/* first the introduction, then what I do now, then the projects at the bottom */
+.hello,.now{width:100%;padding-inline:max(3.4vw,16px)}
+.hello{min-height:calc(100vh - 82px);min-height:calc(100svh - 82px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(18px,3vh,32px);padding-bottom:82px}
+.hello h1{height:auto;font-size:clamp(52px,11.4vw,176px);line-height:1}
+.hello p{margin:0;max-width:27em;font-size:clamp(21px,2.1vw,30px);line-height:1.4;text-wrap:pretty}
+.down{display:flex;align-items:center;min-height:48px;color:inherit;font-weight:600;cursor:default;text-underline-offset:5px}
+.down::after{content:"";width:9px;height:9px;margin:-5px 0 0 12px;border:solid;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.down:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.now{padding-block:clamp(40px,8vh,90px) clamp(70px,14vh,150px)}
+.now h2{margin:0 0 clamp(22px,4vh,40px);font:var(--hw) clamp(34px,4.4vw,64px)/1.08 var(--head);letter-spacing:var(--ls)}
+.now dl{margin:0}.now dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 24px;padding-block:clamp(16px,2.6vh,26px);border-top:2px solid var(--ink)}
+.now dt{color:var(--soft)}.now dd{margin:0;max-width:26em;font-size:clamp(21px,2.3vw,34px);line-height:1.3;text-wrap:pretty}
+.work{display:flex;flex-direction:column;width:100%;min-height:calc(100vh - 54px);min-height:calc(100svh - 54px)}
+.work .intro{padding-top:clamp(22px,4vh,44px)}
+.why{width:100%;padding:clamp(40px,8vh,90px) max(3.4vw,16px)}
+.why h2{margin:0 0 clamp(18px,3vh,30px);font:var(--hw) clamp(34px,4.4vw,64px)/1.08 var(--head);letter-spacing:var(--ls);text-wrap:balance}
+.why p{margin:0 0 .7em;max-width:30em;font-size:clamp(21px,2.3vw,34px);line-height:1.36;text-wrap:pretty}
+.reading .name,.reading .why,.reading .hello,.reading .now,.reading .work{display:none}
+/* the row waits until it is on screen */
+.away .on .time,.away .on .shot{animation-play-state:paused}
+@media(max-width:760px){.now dl div{grid-template-columns:minmax(0,1fr)}.now dt{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* slides: they all lie on the same spot, and scrolling morphs one into the next */
+header{position:sticky;top:0;pointer-events:none}#play{pointer-events:auto}
+.track{display:grid;grid-template-columns:minmax(0,1fr);width:100%;margin-top:-82px}
+.track>section{grid-area:1/1;align-self:start;position:sticky;top:0;isolation:isolate}
+.track>:not(.live){pointer-events:none}.reading .track{display:none}
+.name,.why,.now{display:flex;flex-direction:column;justify-content:center}
+.name{width:100%;min-height:100vh;min-height:100svh;padding:82px max(3.4vw,16px);gap:clamp(18px,3vh,32px)}
+.name h1{height:auto;font-size:clamp(56px,14.4vw,230px);line-height:.95;letter-spacing:-.045em;white-space:normal}
+.name h1 span{max-width:6.4em;line-height:.95}
+.name p{margin:0;font-size:clamp(21px,2.1vw,30px);line-height:1.4}
+/* the big title already says the name, so the corner shows it only on the legal pages */
+:root:not(.reading) header b{visibility:hidden}
+.hello,.why,.now{min-height:100vh;min-height:100svh}.hello{padding-block:40px}
+.now{padding-block:clamp(32px,6vh,70px)}
+footer{position:relative}
+.reading header{position:static}
+/* the shared background. Its colours, sizes and places are in the script, under "looks" */
+header{z-index:3}
+.name,.why,.hello,.now{overflow:clip}
+#stage{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.orb,.clock{position:absolute;left:0;top:0;animation:breathe 7s ease-in-out infinite alternate}
+@keyframes breathe{to{scale:1.05}}
+/* words melt from one slide to the next. --in and --set go from 0 to 1 as a slide arrives and leaves; --show and --blur follow them */
+.name>p,.hello>:is(p,.down),.why>p,.now>dl,.work .line{opacity:var(--show,1);filter:blur(var(--blur,0px));transform:translateY(calc((1 - var(--in,1))*46px - var(--set,0)*46px))}
+.track :is(h1,h2){transform-origin:0 0;opacity:var(--word,1);filter:blur(calc(var(--blur,0px)*.7))}
+.work .panels{opacity:var(--show,1);scale:calc(.86 + .14*var(--in,1))}
+.stars,.bits,.clouds,.shoot,footer{opacity:var(--show,1)}
+.off *{animation-play-state:paused}.off .shoot{visibility:hidden}
+/* dots to jump between slides, on wide screens */
+.dots{position:fixed;z-index:4;right:4px;top:50%;translate:0 -50%;display:flex;flex-direction:column;transition:opacity .35s,visibility .35s}
+.dots button{display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;background:none;cursor:default}
+.dots button::before{content:"";width:9px;height:9px;border-radius:9px;background:#121212;opacity:.38;transition:height .35s,opacity .35s}
+.dots button:hover::before{opacity:.8}.dots [aria-current]::before{height:24px;opacity:1}
+.dots button:focus-visible{outline:3px solid #121212;outline-offset:-3px;border-radius:8px}
+.dots.gone,.reading .dots{opacity:0;visibility:hidden}
+@media(max-width:760px){.dots{display:none}}
+/* clouds */
+.clouds{position:absolute;z-index:-1;inset:0;overflow:clip;pointer-events:none;transition:opacity .4s}
+.clouds svg{position:absolute;left:0;top:var(--t);width:var(--w);fill:var(--puff);animation:drift-by var(--time) linear infinite}
+@keyframes drift-by{from{transform:translateX(calc(-1*var(--w)))}to{transform:translateX(100vw)}}
+#stage .clouds{--puff:#c6fbf1}.now .clouds{--puff:#cdeffc}.work .clouds{--puff:#dbf6ff}.crab .work .clouds{opacity:0}
+/* the city */
+.city{position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:clamp(110px,21vh,190px)}
+.city{transform-origin:50% 100%;transform:scaleY(calc(1 - var(--set,0)))}.city .far{fill:#4fbfe9}.city .near{fill:#3a8fe4}.city .lamp{fill:#2c70c6;transition:fill .5s}.city .lamp.lit{fill:#efffae}
+/* pixels rising off the blocks */
+.bits i{position:absolute;z-index:-1;left:var(--l);bottom:12vh;width:var(--s);height:var(--s);background:var(--c);animation:rise var(--time) linear infinite}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translateY(-68vh) rotate(180deg);opacity:0}}
+/* a shooting star now and then */
+.shoot{position:absolute;z-index:-1;left:52%;top:7%;width:130px;height:3px;border-radius:3px;background:linear-gradient(90deg,#fff6d6,#fff6d600);animation:shoot 8s ease-in infinite 1.5s}
+@keyframes shoot{0%{transform:rotate(-24deg) translateX(0);opacity:0}2%{opacity:1}10%{transform:rotate(-24deg) translateX(-44vw);opacity:0}100%{transform:rotate(-24deg) translateX(-44vw);opacity:0}}
+/* on the first slide the circle is a clock with the visitor's own time */
+.clock{fill:none;stroke:#fff;stroke-linecap:round}
+.clock .ticks{stroke:#bdf3ff;stroke-width:2}.clock .hour{stroke-width:4.4}.clock .min{stroke-width:3}.clock .sec{stroke:#e6ff8f;stroke-width:1.4}.clock circle{fill:#fff;stroke:none}
+/* toys on the introduction */
+.toys{--x0:50%;--y0:27%;--x1:74%;--y1:108%}.toys svg{position:absolute;left:calc(var(--l) + (var(--x0) - var(--l))*(1 - var(--in,1)) + (var(--x1) - var(--l))*var(--set,0));top:calc(var(--t) + (var(--y0) - var(--t))*(1 - var(--in,1)) + (var(--y1) - var(--t))*var(--set,0));scale:calc(var(--in,1)*(1 - var(--set,0)));opacity:var(--show,1);width:calc(clamp(44px,5.4vw,84px)*var(--s));margin:calc(clamp(44px,5.4vw,84px)*var(--s)/-2);overflow:visible;transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--a));animation:bob 4.6s ease-in-out infinite alternate;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.toys svg:nth-child(2){animation-duration:5.8s;animation-delay:-2s}.toys svg:nth-child(3){animation-duration:3.9s;animation-delay:-1s}.toys svg:nth-child(4){animation-duration:5.2s;animation-delay:-3s}.toys svg:nth-child(5){animation-duration:4.2s;animation-delay:-2.6s}
+.toys .held{animation-play-state:paused}
+@keyframes bob{from{translate:0 -7px}to{translate:0 9px}}
+/* the chart that turns into blocks */
+.chart{transform-origin:50% 100%;transform:scaleY(calc(var(--in,1)*(1 - var(--set,0))));position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:clamp(150px,27vh,260px)}
+.chart .up{fill:#121212}.chart .down{fill:#c9b8ff;stroke:#121212;stroke-width:3}.chart .wick{stroke:#121212;stroke-width:3}.chart .close{stroke:#121212;stroke-width:3;stroke-dasharray:3 9;stroke-linecap:round}
+.chart .col{animation:hop 2.6s ease-in-out infinite;animation-delay:calc(var(--i)*.13s)}
+@keyframes hop{0%,55%,100%{transform:translateY(0)}72%{transform:translateY(-22px)}}
+/* stars around the moon */
+.stars i{position:absolute;z-index:-1;width:var(--s);height:var(--s);background:#fff6d6;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:twinkle var(--time) ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.25;scale:.6}to{opacity:1;scale:1.1}}
+@media(max-width:760px){.toys{--x1:60%}.toys svg{--l:var(--ml)!important;--t:var(--mt)!important}}
+.reading #base{background:#fff!important}
+/* on phones the bottom links take two lines */
+@media(max-width:760px){.work{min-height:calc(100vh - 98px);min-height:calc(100svh - 98px)}}
+/* big words made of single letters, so each one can hop */
+.word{display:inline-block;white-space:nowrap;font-style:normal}.word i{display:inline-block;font-style:normal}
+/* the scene leans gently away from the mouse; --mx and --my go from -1 to 1 */
+.orb,.clock{translate:calc(var(--mx,0)*var(--far,-10px)) calc(var(--my,0)*var(--far,-10px));transition:translate .9s cubic-bezier(.2,.7,.2,1)}
+.orb:nth-of-type(2){--far:-17px}.orb:nth-of-type(3),.clock{--far:-25px}
+.toys{position:absolute;inset:0;translate:calc(var(--mx,0)*16px) calc(var(--my,0)*12px);transition:translate .9s cubic-bezier(.2,.7,.2,1)}
+.city .far{translate:calc(var(--mx,0)*9px) 0;transition:translate .9s cubic-bezier(.2,.7,.2,1)}
+/* the chart builds itself: candles grow from left to right, then the blocks drop in */
+.chart{transform:scaleY(calc(1 - var(--set,0)))}
+.chart .close{opacity:var(--in,1)}.candle{transform-box:fill-box;transform-origin:50% 100%;scale:1 clamp(0,(var(--in,1)*2.4 - var(--i)*.09),1)}
+.chart .col{translate:0 calc((1 - clamp(0,(var(--in,1)*2.6 - .5 - var(--i)*.07),1))*-420px);opacity:clamp(0,(var(--in,1)*2.6 - .5 - var(--i)*.07)*3,1)}
+/* the rows slide in one after another */
+.now dl div{translate:calc((1 - var(--in,1))*(70px + var(--i)*110px)) 0}
+/* pixels that pop out where people click */
+.pop{position:fixed;z-index:5;width:11px;height:11px;pointer-events:none}
+/* the first two slides are centred; the rest start at the left */
+.name,.hello{text-align:center}
+.name{justify-content:flex-start;padding-top:47vh;padding-top:47svh}
+.name h1{font-size:clamp(56px,10.4vw,210px)}.name h1 span{max-width:none}
+.hello{align-items:center}
+@media(max-width:760px){.name h1 span{max-width:6.4em}}
+/* ---------- this version's own look ---------- */
+.name h1,.hello h1,.why h2,.now h2{text-transform:uppercase}:root:not(.crab) .work h1{text-transform:uppercase;font-size:clamp(46px,6.8vw,104px)}
+.name,.hello{text-align:left}
+.name{justify-content:flex-start;padding-top:5vh;gap:2.4vh}.name h1{font-size:min(28.5vh,27vw);line-height:.87}.name h1 span{max-width:none;line-height:.87}.name .word{display:block}
+.name p{font-weight:700;font-size:clamp(20px,2.3vw,34px)}
+.hello{align-items:flex-start;justify-content:flex-end;padding-bottom:17vh;gap:4.5vh}.hello h1{font-size:min(19vw,42vh);line-height:.84}.hello p{max-width:31em}
+.why{padding-top:12vh}.why h2,.now h2{font-size:clamp(46px,8vw,128px);line-height:.88;margin-bottom:2.4vh}.why p{max-width:31em;font-size:clamp(20px,1.95vw,29px)}
+.now{padding-block:4vh 12vh}.now h2{margin-bottom:3vh}.now dl div{border-top-width:4px;padding-block:clamp(10px,1.8vh,20px)}.now dt{color:var(--ink);font-weight:700}.now dd{font-size:clamp(20px,2vw,30px)}
+.toys,.clouds,.city,.bits,.stars,.shoot{display:none}
+.clock{stroke:#fff0d2}.clock .ticks{stroke:#ffc52e}.clock .sec{stroke:#ff6a3d}.clock circle{fill:#fff0d2}
+.rays{position:absolute;left:0;top:0}.rays i{position:absolute;width:260vmax;height:260vmax;left:-130vmax;top:-130vmax;background:repeating-conic-gradient(#ffffff3d 0 9deg,#fff0 9deg 18deg);animation:spin 80s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.tape{position:absolute;left:-4vw;top:0;width:108vw;height:60px;overflow:hidden;background:#2b46ff;color:#fff}
+.tape div{display:flex;align-items:center;width:max-content;height:100%;gap:26px;font:900 34px/60px "Big Shoulders Display","Arial Narrow",sans-serif;text-transform:uppercase;white-space:nowrap;translate:calc(var(--run,0px) - 200px) 0;animation:tape 60s linear infinite}
+.tape b{width:0;height:0;border:11px solid transparent;border-top:0;border-bottom:18px solid #ffd02b}.tape b:nth-of-type(even){border-bottom-color:#ff8fc4;rotate:180deg}
+@keyframes tape{to{transform:translateX(-25%)}}
+.chart .down{fill:#ff9fd0}
+.panel,.empty,.ghost div,.next::before{border-radius:0}
+@media(max-width:760px){.name{padding-top:41vh}.name h1{font-size:min(29vw,15.5vh)}.hello h1{font-size:19.4vw}.hello{padding-bottom:15vh}.why h2,.now h2{font-size:14vw}.tape{height:46px}.tape div{font-size:25px}:root:not(.crab) .work h1{font-size:15vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}#auto{display:none}}
+</style>
+</head>
+<body>
+<div id="base" style="background:var(--sky)"></div>
+<!-- the one background behind all slides: its colours, circle and clock change shape from slide to slide -->
+<div id="stage" aria-hidden="true"><div class="clouds"></div><i class="orb"></i><i class="orb"></i><i class="orb"></i><svg class="clock" viewBox="-50 -50 100 100"><g class="ticks"></g><path class="hour" d="M0 5V-22"/><path class="min" d="M0 7V-35"/><path class="sec" d="M0 10V-38"/><circle r="3"/></svg></div>
+<header><b>After Hours Studio</b><a id="play" target="_blank" rel="noopener" hidden>Play Crab Tower</a></header>
+<nav class="dots" aria-label="Slides"></nav>
+<div class="track">
+<section class="name">
+  <!-- offices at the end of the day: lights go on and off, and a click switches one -->
+  <svg class="city" viewBox="0 0 1280 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <h1><span>After Hours Studio</span></h1>
+  <p>Apps and games, made after work.</p>
+</section>
+<section class="hello">
+  <!-- things to throw around: drag with a mouse, or tap to spin -->
+  <div class="toys" aria-hidden="true">
+    <svg style="--l:13%;--t:80%;--ml:62%;--mt:71%;--s:1;--a:9deg" viewBox="0 0 60 60"><rect x="9" y="2" width="42" height="56" rx="6" fill="#fff6d6"/><path d="M15 9h30v12H15z" fill="#121212"/><path d="M15 27h8v7h-8zM26 27h8v7h-8zM15 38h8v7h-8zM26 38h8v7h-8zM15 49h8v4h-8zM26 49h8v4h-8z" fill="#86b4ff"/><path d="M37 27h8v7h-8z" fill="#121212"/><path d="M37 38h8v15h-8z" fill="#ff6b5e"/></svg>
+    <svg style="--l:77%;--t:13%;--ml:90%;--mt:6%;--s:.9;--a:-8deg" viewBox="0 0 60 60"><path d="M15 6h30l13 17-28 33L2 23z" fill="#bba8ff"/><path d="M15 6h30l-7 17H22z" fill="#fff"/><path d="M22 23h16l-8 33z" fill="#d9ceff"/></svg>
+    <svg style="--l:12%;--t:25%;--ml:62%;--mt:9%;--s:1.25;--a:-10deg" viewBox="0 0 60 60"><rect x="13" y="2" width="34" height="56" rx="7" fill="#121212"/><rect x="17" y="8" width="26" height="42" rx="2" fill="#bba8ff"/><path d="M21 13h7v7h-7zM32 13h7v7h-7zM21 24h7v7h-7z" fill="#fff"/><path d="M32 24h7v7h-7z" fill="#ffcb3d"/></svg>
+    <svg style="--l:88%;--t:29%;--ml:86%;--mt:20%;--s:1.2;--a:12deg" viewBox="0 0 60 60"><path d="M21 4h18v17h17v18H39v17H21V39H4V21h17z" fill="#121212"/><path d="M30 9l5 7H25zM30 51l5-7H25zM9 30l7-5v10zM51 30l-7-5v10z" fill="#86b4ff"/></svg>
+    <svg style="--l:8%;--t:54%;--ml:36%;--mt:19%;--s:.95;--a:-6deg" viewBox="0 0 63 63"><path d="M9 9h18v9h9V9h18v9h9v18h-9v9h-9v9h-9v9h-9v-9h-9v-9H9v-9H0V18h9z" fill="#fff"/><path d="M9 18h9v9H9z" fill="#86b4ff"/></svg>
+    <svg style="--l:91%;--t:60%;--ml:88%;--mt:66%;--s:1;--a:8deg" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#ffcb3d"/><circle cx="30" cy="30" r="20" fill="none" stroke="#121212" stroke-width="3"/><rect x="26" y="19" width="8" height="22" rx="2" fill="#121212"/></svg>
+    <svg style="--l:27%;--t:13%;--ml:16%;--mt:9%;--s:.85;--a:0deg" viewBox="0 0 60 60"><path d="M12 4l38 26-17 4 10 18-9 5-10-19-12 12z" fill="#fff"/></svg>
+  </div>
+  <h1><span>Hi, I'm Kash</span></h1>
+  <p>Making apps and games is my hobby, not my job. I get an idea, try to build it, and put it here for you to play.</p>
+  <a class="down" href="#projects">See my projects</a>
+</section>
+<section class="why">
+  <!-- the market closes at the dashed line; after it, the chart turns into game blocks -->
+  <div class="bits" aria-hidden="true"></div>
+  <svg class="chart" viewBox="0 0 1280 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <h2>Why After Hours Studio?</h2>
+  <p>In finance, "after hours" is the trading that carries on once the market has closed.</p>
+  <p>For me, it's what happens once the day job is done. The numbers stop, the ideas start, and some of them turn into apps and games. The name covers both halves of my day.</p>
+</section>
+<section class="now">
+  <div class="clouds" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <i class="shoot" aria-hidden="true"></i>
+  <h2>What I do now</h2>
+  <dl>
+    <div><dt>By day</dt><dd>I work in finance. Numbers, mostly.</dd></div>
+    <div><dt>After work</dt><dd>I make things for fun. I don't come from a tech background, so I learn as I go.</dd></div>
+    <div><dt>So far</dt><dd>Crab Tower, a game about a chatty crab outrunning rising soup.</dd></div>
+    <div><dt>Next</dt><dd>More apps and games, each with its own look.</dd></div>
+  </dl>
+</section>
+<!-- the projects: the headline, the sliding row and everything in it -->
+<section class="work" id="projects">
+<div class="clouds" aria-hidden="true"></div>
+<div class="intro"><h1><span>I make apps and games</span></h1><div class="line"><p class="bio">My day job is numbers. This is what I do for fun.</p><div class="ctl"><button id="back">Back</button><button id="fwd">Next</button><button id="auto">Pause</button></div></div></div>
+<ul class="panels" id="panels">
+  <li class="ghost" aria-hidden="true"><div></div></li>
+  <li data-t="crab"><button class="panel" aria-label="Crab Tower. A chatty crab outruns rising soup."><img class="shot" src="crab-tower.png" alt=""><span class="who"><img class="logo" src="crab-logo.png" alt=""><span class="about">A chatty crab outruns rising soup.</span></span></button><div class="get"><a class="rules" href="#crab-privacy">Privacy and terms</a></div>
+  <!-- this project's own policies. A new project gets the same window with its own words -->
+  <section class="win" role="dialog" aria-label="Crab Tower: privacy and terms" data-name="Crab Tower" tabindex="-1" hidden>
+  <div class="bar"><b>Crab Tower</b><nav aria-label="Crab Tower policies"><a href="#crab-privacy">Privacy</a><a href="#crab-terms">Terms</a></nav><a class="shut" href="#home">Close</a></div>
+  <div class="page" tabindex="0" role="region" aria-label="Policy text">
+<article data-p="crab-privacy">
+<h2>Crab Tower privacy policy</h2>
+<p class="date">Last changed 28 December 2026</p>
+<h3>In short</h3>
+<p>No ads, no tracking, no cookies and nothing to buy. You need no account to play, and we collect no data about you.</p>
+<h2 class="part">On iPhone and iPad</h2>
+<h3>On this device</h3>
+<p>Your scores, pearls, outfits, goals, achievements, settings and a recording of your best climb stay on this device, and in your own backup if you make one. Once you have answered whether your scores may go on the world leaderboards, that answer is kept here too, with your Game Center player ID. All of it is kept until you erase it or delete the game.</p>
+<h3>World leaderboards</h3>
+<p>Only if you say yes. Then your best scores, your scores from the daily tower and your achievements go to Apple's Game Center. Everyone who plays can see the scores there with your Game Center name and picture, and so can we. Who sees your achievements is up to your Game Center settings. Apple keeps all of it under <a href="https://www.apple.com/legal/privacy/data/en/game-center/" target="_blank" rel="noopener">its own privacy policy</a>. You can stop at any time in Settings: whatever is new then stays on this device.</p>
+<h3>Races with friends</h3>
+<p>Devices close to each other talk directly, without a server. They send a crab name from a fixed list, an outfit, where the crab is and what he says. None of it is kept.</p>
+<h3>Adult jokes</h3>
+<p>They start switched off, and turning them on takes an age check. On newer devices Apple asks whether you want to share your age range. On others there is a question for grown-ups. The game only learns whether you are 18 or over, and keeps nothing but the switch.</p>
+<h3>Children</h3>
+<p>We collect no data about children either. While a child's Game Center account is signed in, adult jokes stay off, and a grown-up has to agree before a score goes on the world leaderboards.</p>
+<h3>Deleting your data</h3>
+<p>"Erase everything" in the game, under Settings, Privacy, deletes everything the game has stored on this device. To have your scores taken off the world leaderboards, write to us with your Game Center name. We use your message only to answer you.</p>
+<h2 class="part">On the web</h2>
+<h3>Adults only</h3>
+<p>The crab swears and tells filthy jokes, so the web version is for people of 18 and over. It asks for your age before it starts. Your answer goes nowhere. Your browser only remembers that you passed, until you close the tab, or for good if you switch the question off.</p>
+<h3>In this browser</h3>
+<p>Your scores, pearls, outfits, goals, achievements, settings and a recording of your best climb are kept in this browser, on this device only. The game's own files are kept here too, so that it can start without internet. All of it stays until you erase it or clear the game site's data. Some browsers also clear it by themselves when you have not visited for a while.</p>
+<h3>Games with friends</h3>
+<p>When you open a game with a friend or enter a code, your browser contacts the free server of the PeerJS project and a server of Cloudflare, which introduce the two devices to each other. Both see the internet address of your device and handle it under their own privacy policies.</p>
+<p>After that the devices talk directly to each other, and encrypted. They have to know each other's internet address for that, so only play with people you trust. They send a made-up name, the outfit and position of your crab, and which of his lines he says. You cannot write to each other, and none of it is kept.</p>
+<h3>The website</h3>
+<p>As on any website, the company that runs the web server sees the internet address of your device and which browser you use. It handles them under its own privacy policy. As long as you play alone, the game sends nothing about you and contacts no other company.</p>
+<h3>Children</h3>
+<p>The web version is not for children, and we collect no data about them either.</p>
+<h3>Deleting your data</h3>
+<p>"Erase everything" in the game, under Settings, Privacy, deletes everything the game has stored about you and your climbs in this browser. The game's own files go when you clear the game site's data.</p>
+<h2 class="part">Good to know</h2>
+<p>The crab's voice is computer-made and copies no real person.</p>
+<h3>Contact</h3>
+<p class="contact"></p>
+</article>
+<article data-p="crab-terms">
+<h2>Crab Tower terms</h2>
+<p class="date">Last changed 28 December 2026</p>
+<h3>On iPhone and iPad</h3>
+<p>Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">standard licence for apps</a> applies to this game.</p>
+<h3>On the web</h3>
+<p>The <a href="#terms">general terms of this website and portfolio</a> apply.</p>
+<h3>Credits</h3>
+<p>The crab's voice is computer-made with Chatterbox Turbo (MIT licence) and Kokoro-82M (Apache 2.0 licence).</p>
+<h3>Contact</h3>
+<p class="contact"></p>
+</article>
+  </div></section></li>
+  <li class="next"><div class="empty">
+    <svg viewBox="60 14 620 278" role="img" aria-label="A building site where a crane keeps trying to deliver a small light bulb to an empty head">
+      <path d="M70 286h600"/>
+      <path class="thin" d="M138 286V60M166 286V60M138 286l28-28-28-28 28-28-28-28 28-28-28-28 28-28-28-28"/>
+      <path d="M152 60V24L84 60M152 24l330 36M84 60h398v-14H84z"/><path class="fill" d="M78 60h34v30H78zM138 60h36v34h-36z"/>
+      <path class="head" d="M536 286v-44c-26 4-40-6-40-26v-22l-16-8 18-36c2-60 40-94 88-94 54 0 88 40 88 92 0 38-20 56-24 82v56z"/>
+      <circle class="spot" cx="586" cy="132" r="34"/><text class="q" x="586" y="144">?</text>
+      <g class="trolley"><path class="fill" d="M-12 60h24v9h-24z"/><g class="swing"><path class="thin" d="M0 69v36"/>
+        <g transform="translate(0 134)"><path d="M-6 22v12M6 22v12"/><path class="glass" d="M-9 22v-7c-8-5-12-11-12-18a21 21 0 0 1 42 0c0 7-4 13-12 18v7z"/><path d="M-9 15h18"/><circle cx="-7" cy="0" r="2.6"/><circle cx="7" cy="0" r="2.6"/><path d="M-4 9q4-4 8 0"/><path class="hat" d="M-25-8h50M-19-8a19 19 0 0 1 38 0z"/></g></g></g>
+      <path d="M296 286v-64M404 286v-64"/><path class="glass" d="M280 222h140v30H280z"/><path class="fill" d="M290 252l20-30h20l-20 30zM330 252l20-30h20l-20 30zM370 252l20-30h20l-20 30z"/>
+      <path class="cone" d="M216 284l14-44h8l14 44zM446 284l11-34h7l11 34z"/><path d="M206 286h56M438 286h46M223 264h22"/>
+    </svg>
+    <p><b>Coming soon</b>The idea still hasn't reached my brain.</p>
+  </div></li>
+</ul>
+</section>
+</div>
+<!-- the legal pages: one is shown at a time, by the word after # in the address -->
+<main id="papers" hidden>
+<p><a href="#home">Back to the home page</a></p>
+<nav class="tabs" aria-label="Legal pages"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#legal">Legal and regulatory</a></nav>
+
+<article data-p="privacy">
+<h2>Website privacy policy</h2>
+<p class="date">Last changed 28 December 2026</p>
+<h3>In short</h3>
+<p>This is a personal hobby site. It has no accounts, forms, ads, tracking or cookies of its own, and I don't collect data about you.</p>
+<h3>What other companies receive</h3>
+<p>As on any website, the company that hosts this site sees the internet address of your device and which browser you use, and handles them under its own privacy policy.</p>
+<p>The site loads its lettering from Google Fonts, so Google also receives your internet address and browser type. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
+<h3>Links to other places</h3>
+<p>Links can take you to games, app stores and other sites. What happens there is covered by their own policies. Each project has its own privacy policy, which opens inside its panel.</p><ul class="projects"></ul><p></p>
+<h3>If you write to me</h3>
+<p>I use your message and address only to answer you, and I don't pass them on unless the law requires it.</p>
+<h3>Your rights</h3>
+<p>Depending on where you live, you may have the right to ask what data someone holds about you, and to have it corrected or deleted. You can ask me at any time.</p>
+<h3>Changes</h3>
+<p>If this policy changes, the new version appears here with a new date.</p>
+<h3>Contact</h3>
+<p class="contact"></p>
+</article>
+
+<article data-p="terms">
+<h2>Terms for this website and portfolio</h2>
+<p class="date">Last changed 28 December 2026</p>
+<h3>What these terms cover</h3>
+<p>They cover this website and the way it presents my projects. By using the site, you agree to them. If you don't agree, please don't use it.</p>
+<h3>How the portfolio works</h3>
+<p>Each panel on the home page is one app or game that I made as a hobby. I may add, change, move or remove projects at any time. A "Coming soon" panel is an idea, not a promise or a release date.</p>
+<h3>Each project has its own rules</h3>
+<p>Every released project has its own privacy policy and terms, which open in a window inside its panel. If they differ from this page, the project's own rules apply to that project.</p>
+<ul class="projects"></ul>
+<h3>App stores and other sites</h3>
+<p>Some links lead to app stores or other websites. Their own terms, prices, age ratings and refund rules apply there, and I don't control what they show or do.</p>
+<h3>Using this site fairly</h3>
+<p>You're welcome to look around, play and share links. Please don't try to break the site, get into parts that aren't public, or use it for anything illegal.</p>
+<h3>Who owns what</h3>
+<p>Unless something says otherwise, the apps, games, pictures and words here are mine. Please don't copy, sell or present them as your own without asking. Short quotes and screenshots for reviews, news or videos are fine.</p>
+<h3>No promises</h3>
+<p>I try to keep things working and correct, but the site is offered as it is, and it may change, break or go offline.</p>
+<h3>Responsibility</h3>
+<p>As far as the law allows, I'm not responsible for losses that come from using this site. Nothing here limits rights that the law gives you and that can't be taken away.</p>
+<h3>Changes</h3>
+<p>If these terms change, the new version appears here with a new date.</p>
+<h3>Contact</h3>
+<p class="contact"></p>
+</article>
+
+<article data-p="legal">
+<h2>Legal and regulatory information</h2>
+<p class="date">Last changed 28 December 2026</p>
+<h3>Who runs this site</h3>
+<p>Kash, as a personal hobby.</p>
+<p class="contact"></p>
+<h3>Not connected to my job</h3>
+<p>I work in finance, but this site and its projects have nothing to do with my employer. Nothing here is financial, investment, legal or other professional advice, or an offer of any financial service.</p>
+<h3>Data protection</h3>
+<p>The <a href="#privacy">website privacy policy</a> covers this site. Each project's own policy says what that project stores. Depending on where you live, privacy laws may give you rights over your data, and you can use them by writing to me.</p>
+<h3>Children and age limits</h3>
+<p>This website has no adult content of its own. A project may have parts meant for adults or an age rating in an app store. Its own terms say so.</p>
+<h3>Consumer rights</h3>
+<p>Nothing is sold on this website. If a project is ever sold through an app store, that store handles payment and refunds under its own rules. Your legal rights as a consumer always stay in place.</p>
+<h3>Copyright</h3>
+<p>© 2026 Kash. The apps, games, pictures and words on this site are protected by copyright unless something says otherwise.</p>
+<h3>Names that belong to others</h3>
+<p>Apple, App Store, Game Center, iPhone and iPad are trademarks of Apple Inc. Google Fonts is a service of Google LLC. Neither company sponsors or endorses this site.</p>
+<h3>Credits</h3>
+<p>The website's lettering is Big Shoulders Display and Archivo, used under the SIL Open Font License. Credits for a project are in that project's own terms.</p>
+<h3>Reporting a problem</h3>
+<p>If you think something here uses your work, breaks a rule or is hard to use with a disability, write to me and I'll look into it.</p>
+</article>
+</main>
+<footer><span>© 2026 After Hours Studio</span><nav aria-label="Legal"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#legal">Legal</a></nav></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* one game, two ways to play: paste the web addresses here and the buttons appear */
+const PLAY=[['Play Crab Tower','https://kash-debug5.github.io/crab-tower-web/'],['App Store','']];
+/* a second button at the top of the first slide: change false to true to show it */
+if(false&&/^https?:/.test(PLAY[0][1])){$('#play').href=PLAY[0][1];$('#play').hidden=false}
+$('.get').insertAdjacentHTML('afterbegin',PLAY.filter(p=>/^https?:/.test(p[1])).map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join(''));
+/* one row: projects first, the building site last on the right */
+const box=$('#panels');const ghost=$('.ghost'),all=[...box.children].filter(l=>l!==ghost),N=all.length,items=all.filter(l=>l.dataset.t),base=$('#base');let now='',wait,slid=-1e4;
+const put=(l,o)=>{l.o=o;l.style.setProperty('--o',o);l.style.setProperty('--z',o?.9:1)};
+/* the empty dashed panel always waits to the left of the first project; the last panel lines up with the right edge */
+const line=()=>{put(ghost,all[0].o-1);box.style.setProperty('--side',N>1&&all[N-1].o===0?1:0)};
+all.forEach(put);line();
+function theme(t,li){
+  clearTimeout(wait);if(t===now)return;
+  const w=document.createElement('div');w.className='wash pat '+t;
+  /* the plain page needs its own colours while the root still wears the old theme */
+  if(!t)w.style.background='var(--sky)';
+  document.querySelectorAll('.wash').forEach((x,i,a)=>{if(i<a.length-1)x.remove()});base.after(w);
+  [...document.querySelectorAll('.wash')].forEach(x=>x!==w&&w.before(x));
+  const r=(li||items.find(i=>i.o===0)||base).getBoundingClientRect(),x=r.left+r.width/2,y=Math.min(innerHeight,Math.max(0,r.top+r.height/2)),R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+  now=t;root.className=[t,t&&'themed',auto&&'auto',root.classList.contains('hold')&&'hold',root.classList.contains('reading')&&'reading'].filter(Boolean).join(' ');
+  const settle=()=>{if(!w.isConnected)return;base.className=w.className.replace('wash ','');base.style.background=w.style.background;let p;while((p=w.previousElementSibling)&&p.classList.contains('wash'))p.remove();w.remove()};
+  if(calm)return settle();
+  w.animate([{clipPath:`circle(0px at ${x}px ${y}px)`},{clipPath:`circle(${R}px at ${x}px ${y}px)`}],{duration:460,easing:'cubic-bezier(.3,.6,.3,1)'});setTimeout(settle,480);
+}
+/* bring one panel to the front */
+function go(li){
+  const d=li.o;all.forEach(i=>i.classList.toggle('on',i===li));if(!d)return;slid=performance.now();
+  all.forEach(l=>put(l,l.o-d));line();
+  /* once it stops, the panel under a resting mouse sets the theme */
+  setTimeout(()=>{const h=items.find(i=>i.matches(':hover'));if(h&&root.classList.contains('hold'))theme(h.dataset.t,h)},960);
+}
+/* the show runs by itself: when the middle panel's time line fills up, the row slides on */
+const hold=on=>root.classList.toggle('hold',on);let auto=!calm;
+const step=(d=1)=>{if(document.body.classList.contains('open'))location.hash='home';theme('');go(all.find(l=>l.o===d)||all[d>0?0:N-1])};
+const flags=()=>{root.classList.toggle('auto',auto);$('#auto').textContent=auto?'Pause':'Play'};
+for(const li of all){li.firstElementChild.insertAdjacentHTML('beforeend','<span class="time"></span>');if(!li.dataset.t)li.onclick=()=>go(li)}
+for(const li of items){const b=li.firstElementChild;
+  /* the mouse is over this panel; panels passing by during a slide do not count */
+  li.onpointerenter=li.onpointermove=e=>{if(e.pointerType==='mouse'&&performance.now()-slid>950)theme(li.dataset.t,li)};
+  /* off the panel: back to the main theme; the short wait bridges the gap between two panels */
+  li.onpointerleave=e=>{if(e.pointerType==='mouse'){clearTimeout(wait);wait=setTimeout(()=>theme('',li),90)}};
+  b.onfocus=()=>{if(b.matches(':focus-visible')){go(li);theme(li.dataset.t,li);hold(true)}};b.onblur=()=>{theme('',li);hold(box.matches(':hover'))};
+  /* touch screens have no hover, so a tap shows the theme */
+  b.onclick=e=>{go(li);if(e.pointerType==='touch')theme(li.dataset.t,li)}}
+document.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!box.contains(e.target))theme('')});
+box.onpointerenter=e=>{if(e.pointerType==='mouse')hold(true)};
+box.onpointerleave=e=>{if(e.pointerType==='mouse')hold(false)};
+let sx=null;box.onpointerdown=e=>{sx=e.pointerType==='mouse'||e.target.closest('.win')?null:e.clientX};
+box.onpointerup=e=>{if(sx===null)return;const d=sx-e.clientX;sx=null;if(Math.abs(d)>40)step(Math.sign(d))};
+box.addEventListener('animationend',e=>{if(e.animationName==='time'&&auto)step()});
+$('#back').onclick=()=>step(-1);$('#fwd').onclick=()=>step();
+$('#auto').onclick=()=>{auto=!auto;flags();if(auto)step()};
+/* legal pages. Put the public email address here and it appears on all of them */
+const CONTACT='';
+document.querySelectorAll('.contact').forEach(p=>{if(CONTACT){p.textContent='Questions and requests: '+CONTACT;return}p.innerHTML='Questions and requests: <a href="https://github.com/kash-debug5/studio/issues" target="_blank" rel="noopener">write to me on GitHub</a>. Anyone can read what is posted there, so please leave out private details.'});
+const papers=$('#papers'),sheets=[...papers.querySelectorAll('article')];
+const wins=[...document.querySelectorAll('.win')],mark=(nav,p)=>nav.querySelectorAll('a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+/* the general pages list every project that has its own window */
+document.querySelectorAll('.projects').forEach(u=>u.innerHTML=wins.map(w=>`<li>${w.dataset.name}: ${[...w.querySelectorAll('nav a')].map(a=>`<a href="${a.hash}">${a.textContent.toLowerCase()}</a>`).join(', ')}</li>`).join(''));
+let opened=null,toWork=()=>{};
+const route=()=>{const p=location.hash.slice(1),on=sheets.some(a=>a.dataset.p===p),w=wins.find(w=>w.querySelector(`article[data-p="${CSS.escape(p)}"]`))||null,was=opened;
+  if(on)theme('');const read=root.classList.contains('reading');root.classList.toggle('reading',on);papers.hidden=!on;sheets.forEach(a=>a.hidden=a.dataset.p!==p);mark(papers.querySelector('.tabs'),p);
+  if(on||read)scrollTo({top:0,behavior:'instant'});if(p==='projects')toWork();
+  opened=w;document.body.classList.toggle('open',!!w);
+  for(const x of wins){const li=x.parentElement;x.hidden=x!==w;li.querySelector('.panel').inert=li.querySelector('.get').inert=x===w}
+  if(w){w.querySelectorAll('article').forEach(a=>a.hidden=a.dataset.p!==p);mark(w.querySelector('nav'),p);w.querySelector('.page').scrollTop=0;go(w.parentElement);
+    if(w!==was)w.focus({preventScroll:true});toWork();w.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'})}
+  else if(was&&!on)was.parentElement.querySelector('.rules').focus({preventScroll:true})};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&opened)location.hash='home'});
+items[0].classList.add('on');
+addEventListener('hashchange',route);route();
+/* split the two big headlines into letters; screen readers still get the whole line */
+for(const s of document.querySelectorAll('.name h1 span,.hello h1 span')){const line=s.textContent;s.parentElement.setAttribute('aria-label',line);s.setAttribute('aria-hidden','true');s.innerHTML=line.split(' ').map(w=>`<i class="word">${[...w].map(c=>`<i>${c}</i>`).join('')}</i>`).join(' ')}
+document.querySelectorAll('.now dl div').forEach((d,i)=>d.style.setProperty('--i',i));
+/* slides: all of them lie on the same spot; scrolling melts one into the next */
+const head=$('header'),foot=$('footer'),track=$('.track'),stage=$('#stage'),orbs=[...document.querySelectorAll('.orb')],clock=$('.clock'),slides=['.name','.hello','.why','.now','.work'].map($),titles=slides.map(s=>s.querySelector('h1,h2')),end=slides.length-1;
+const clamp=v=>Math.max(0,Math.min(1,v)),soft=v=>(v=clamp(v),v*v*(3-2*v)),mix=(a,b,k)=>a+(b-a)*k,fit=(a,v,b)=>Math.max(a,Math.min(b,v));
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),blend=(a,b,k)=>`rgb(${rgb(a).map((v,i)=>Math.round(mix(v,rgb(b)[i],k))).join(' ')})`,sky=getComputedStyle(root).getPropertyValue('--sky').trim();
+/* looks, one per slide: two background colours; outer, middle and inner circle; where the circle is (across, down; then the same on phones) and how big */
+/* r: how round each corner is, turn: how far the shape is turned, tape: where the ticker runs and its slant (then the same on phones) */
+const RATIO=[1,.76,.52];
+const looks=[
+  {bg:['#ff6a3d','#ff6a3d'],orb:['#ffc52e','#fff0d2','#2b46ff'],at:[.76,.42,.72,.2],size:(w,h)=>Math.min(w*(w<=760?.92:.52),h*.84),r:[50,50,50,50],turn:0,tape:[.915,-2.5]},
+  {bg:['#ffd02b','#ffd02b'],orb:['#ff8fc4','#ff4f3d','#2b46ff'],at:[.78,.3,.72,.24],size:(w,h)=>Math.min(w*(w<=760?.84:.42),h*.62),r:[100,0,0,0],turn:90,tape:[.93,2]},
+  {bg:['#ff9fd0','#ff9fd0'],orb:['#ff4f3d','#ffd02b','#2b46ff'],at:[.88,.3,.84,.13],size:(w,h)=>Math.min(w*.42,h*.46),r:[0,0,0,0],turn:225,tape:[.075,-1.5]},
+  {bg:['#3fd6a8','#3fd6a8'],orb:['#ffd02b','#ff8fc4','#fff0d2'],at:[.86,.17,.84,.08],size:(w,h)=>Math.min(w*.4,h*.4),r:[50,50,0,0],turn:360,tape:[.945,0]},
+  {bg:[sky,sky],orb:[sky,sky,sky],at:[.5,.5,.5,.5],size:(w,h)=>Math.hypot(w,h)*2,r:[0,0,0,0],turn:405,tape:[1.12,0]}];
+const form=(l,A,B)=>`rotate(${mix(A.turn,B.turn,l)}deg);border-radius:${A.r.map((v,j)=>mix(v,B.r[j],l)+'%').join(' ')}`;
+stage.insertAdjacentHTML('beforeend','<div class="tape"><div>'+'<span>After Hours Studio</span><b></b><span>Apps and games, made after work</span><b></b>'.repeat(8)+'</div></div>');
+stage.insertAdjacentHTML('afterbegin','<div class="rays"><i></i></div>');
+const extra=(i,e,k,A,B)=>{const p=W<=760?2:0,r=$('.rays');r.style.transform=`translate(${mix(A.at[p],B.at[p],e)*W}px,${mix(A.at[p+1],B.at[p+1],e)*H}px)`;r.style.opacity=i===3?1-e:1;$('.tape').style.transform=`translateY(${mix(A.tape[0],B.tape[0],e)*H-30}px) rotate(${mix(A.tape[1],B.tape[1],e)}deg)`;$('.tape').style.setProperty('--run',-shown*.55+'px')};
+/* blue to lemon goes through this, or it would turn grey halfway */
+const AQUA='#5fe3e0';
+let W=0,H=0,tops=[],tall=[],names=[],spot=0,shown=scrollY,due=0,last=0;
+const at=i=>tops[i];
+const dots=$('.dots');dots.innerHTML=['After Hours Studio','About me','Why the name','What I do now','Projects'].map(n=>`<button aria-label="${n}"></button>`).join('');
+[...dots.children].forEach((b,i)=>b.onclick=()=>scrollTo({top:at(i),behavior:calm?'instant':'smooth'}));
+function paint(){
+  if(root.classList.contains('reading')){stage.hidden=true;foot.style.removeProperty('--show');return}
+  /* how far each slide has arrived: 0 not yet, 1 all the way */
+  const t=slides.map((_,i)=>{if(!i)return 1;const v=1-clamp((tops[i]-shown)/Math.min(tall[i-1],H));return calm?+(v>=.5):v});
+  spot=0;t.forEach((v,i)=>{if(v>=.5)spot=i});
+  slides.forEach((s,i)=>{const a=t[i],b=i<end?t[i+1]:0,lift=i<end?Math.max(0,Math.min(shown-tops[i],tall[i]-H)):0,show=Math.min(i?soft((a-.36)/.6):1,1-soft(b/.58)),set=(k,v)=>s.style.setProperty(k,v);
+    set('--in',soft(a).toFixed(4));set('--set',soft(b).toFixed(4));set('--show',show.toFixed(3));set('--word',Math.min(i?soft((a-.44)/.42):1,1-soft((b-.14)/.42)).toFixed(3));set('--blur',((1-a+b)*16).toFixed(2)+'px');
+    s.style.transform=lift?`translateY(${-lift}px)`:'';s.classList.toggle('live',i===spot);s.classList.toggle('off',!show);
+    /* headlines travel and change size towards each other while they swap */
+    const me=names[i],move=(o,k,drop)=>{const side=me.mid||o.mid?'c':'l';titles[i].style.transformOrigin=`${me[side]-me.x}px 0`;titles[i].style.transform=k>0&&k<1?`translate(${(o[side]-me[side])*k}px,${(o.y-me.y+drop)*k}px) scale(${mix(1,side==='c'?o.w/me.w:o.f/me.f,k)})`:''};
+    if(b>0)move(names[i+1],soft(b),lift);else if(i)move(names[i-1],1-soft(a),-Math.max(0,tall[i-1]-H));else titles[i].style.transform=''});
+  /* the background: find the two looks we are between */
+  let i=0;while(i<end-1&&t[i+1]>=1)i++;
+  const A=looks[i],B=looks[i+1],k=t[i+1],e=soft(k),p=W<=760?2:0;
+  stage.style.background=`linear-gradient(135deg,${blend(A.bg[0],B.bg[0],e)},${blend(A.bg[1],B.bg[1],e)})`;
+  const wave=Math.sin(Math.PI*k)*(i===end-1?.4:1);
+  orbs.forEach((o,n)=>{
+    /* the inner circles set off a little later, which makes the whole shape look liquid */
+    const l=soft((k-n*.07)/(1-n*.07)),d=mix(A.size(W,H),B.size(W,H),l)*RATIO[n],x=mix(A.at[p],B.at[p],l)*W,y=mix(A.at[p+1],B.at[p+1],l)*H,q=wave*(15-n*2),r=wave*(11+n*2);
+    o.style.cssText=`width:${d}px;height:${d}px;background:${false?l<.5?blend(A.orb[2],AQUA,l*2):blend(AQUA,B.orb[2],l*2-1):blend(A.orb[n],B.orb[n],l)};transform:translate(${x-d/2}px,${y-d/2}px) ${form(l,A,B,wave,q,r)}`;
+    if(n===2)clock.style.cssText=i?'display:none':`width:${d}px;height:${d}px;opacity:${1-soft(k/.55)};transform:translate(${x-d/2}px,${y-d/2}px) rotate(${l*200}deg)`});
+  stage.style.setProperty('--show',slides[0].style.getPropertyValue('--show'));extra(i,e,k,A,B);stage.hidden=t[end]>=1;foot.style.setProperty('--show',soft((t[end]-.5)*2).toFixed(3));
+  head.style.opacity=1-soft(t[1]*2);head.style.visibility=t[1]>.5?'hidden':'';
+  document.body.classList.toggle('away',t[end]<.9);
+  [...dots.children].forEach((b,n)=>n===spot?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));dots.classList.toggle('gone',spot===end)}
+/* the picture follows the scrolling with a short, soft delay, so wheel clicks do not show as steps */
+const flow=now=>{const gap=scrollY-shown;shown=calm||Math.abs(gap)<.5?scrollY:shown+gap*(1-Math.exp(-Math.min(400,now-last)/85));last=now;paint();due=shown===scrollY?0:requestAnimationFrame(flow)};
+const wake=()=>{if(!due){last=performance.now()-16;due=requestAnimationFrame(flow)}};
+/* measure everything again when sizes change */
+const fitAll=()=>{if(!root.classList.contains('reading')){W=root.clientWidth;H=innerHeight;tall=slides.map(s=>s.offsetHeight);let sum=0;tops=tall.map(h=>(sum+=h)-h);track.style.height=sum+'px';names=titles.map((h,i)=>{
+  /* l and c: the left edge and the middle of the words themselves; mid: this slide is centred */
+  h.style.transform='';const words=document.createRange();words.selectNodeContents(h);const r=words.getBoundingClientRect(),l=r.left-slides[i].getBoundingClientRect().left;
+  return {x:h.offsetLeft,l,c:l+r.width/2,w:r.width,mid:false,y:h.offsetTop,f:parseFloat(getComputedStyle(h).fontSize)}})}paint()};
+const jump=i=>{fitAll();scrollTo({top:at(i),behavior:'instant'});shown=scrollY;paint()};
+toWork=()=>jump(end);
+addEventListener('scroll',wake,{passive:true});addEventListener('resize',fitAll);addEventListener('hashchange',()=>{shown=scrollY;fitAll();if(location.hash==='#projects')toWork()});
+const sized=new ResizeObserver(fitAll);slides.forEach(s=>sized.observe(s));document.fonts?.ready.then(fitAll);
+fitAll();if(location.hash==='#projects'||opened){toWork();addEventListener('load',()=>toWork())}
+$('.down').onclick=e=>{e.preventDefault();scrollTo({top:at(end),behavior:calm?'instant':'smooth'})};
+/* never rest halfway through a morph: finish it in the direction of travel */
+let moved=false,rest,down=1,was=scrollY;
+const finish=()=>{clearTimeout(rest);rest=setTimeout(()=>{if(!moved||opened||root.classList.contains('reading'))return;moved=false;const y=scrollY;
+  for(let i=1;i<=end;i++){const b=at(i),a=b-Math.min(tall[i-1],H);if(y>a+2&&y<b-2)return scrollTo({top:(y-a)/(b-a)>(down>0?.2:.8)?b:a,behavior:calm?'instant':'smooth'})}},170)};
+addEventListener('wheel',e=>{if(!e.target.closest?.('.win'))moved=true},{passive:true});
+addEventListener('touchstart',()=>{moved=false},{passive:true});addEventListener('touchend',()=>{moved=true;finish()},{passive:true});
+addEventListener('scroll',()=>{down=Math.sign(scrollY-was)||down;was=scrollY;finish()},{passive:true});
+/* keyboard: show the slide that holds whatever is selected */
+document.addEventListener('focusin',e=>{const i=head.contains(e.target)?0:slides.findIndex(s=>s.contains(e.target));if(i>=0&&i!==spot&&!opened&&!root.classList.contains('reading')&&e.target.matches(':focus-visible'))jump(i)});
+/* clouds: height, width, seconds to cross, head start */
+const puff=(where,list)=>$(where+' .clouds').innerHTML=list.map(([y,w,time,ahead])=>`<svg viewBox="0 0 124 54" style="--t:${y}%;--w:${w}px;--time:${time}s;animation-delay:-${time*ahead}s"><path d="M20 52a18 18 0 0 1 0-36 27 27 0 0 1 49-7 21 21 0 0 1 30 13 15 15 0 0 1 5 30z"/></svg>`).join('');
+puff('#stage',[[7,150,90,.18],[64,190,120,.62],[14,100,75,.5]]);puff('.now',[[84,230,130,.15],[90,170,100,.7],[80,120,85,.45]]);puff('.work',[[3,170,100,.55],[12,110,80,.8],[86,200,125,.3]]);
+/* the city: x, width, height of each building; near ones have windows */
+{let h='';[[0,90,96],[120,70,130],[250,110,84],[400,80,142],[540,100,100],[700,70,150],[820,120,92],[985,80,134],[1110,110,104],[1235,60,140]].forEach(([x,w,y])=>h+=`<path class="far" d="M${x} 190v-${y}h${w}v${y}z"/>`);
+[[40,96,70],[170,78,104],[300,96,58],[440,78,92],[600,114,74],[755,78,118],[880,96,62],[1030,78,98],[1165,96,76]].forEach(([x,w,y],b)=>{h+=`<path class="near" d="M${x} 190v-${y}h${w}v${y}z"/>`;for(let r=0;r*18+22<y;r++)for(let c=0;c*18+22<w;c++)h+=`<rect class="lamp${(b*5+r*3+c*7)%4<2?' lit':''}" x="${x+12+c*18}" y="${190-y+11+r*18}" width="9" height="10"/>`});
+$('.city').innerHTML=h;const lamps=document.querySelectorAll('.lamp');$('.city').onclick=e=>{if(e.target.matches('.lamp'))e.target.classList.toggle('lit')};
+if(!calm)setInterval(()=>{if(!spot)lamps[Math.random()*lamps.length|0].classList.toggle('lit')},450)}
+/* rising pixels: across, size, seconds */
+$('.bits').innerHTML=[[54,12,9],[60,8,12],[66,15,10],[73,9,13],[79,13,8.5],[85,8,11],[91,14,12.5],[96,10,9.5]].map(([x,s,time],i)=>`<i style="--l:${x}%;--s:${s}px;--time:${time}s;--c:${['#e6ff8f','#ffffff','#8af0e0','#7aa2ff'][i%4]};animation-delay:-${i*1.7}s"></i>`).join('');
+/* the clock */
+$('.ticks').innerHTML=Array.from({length:12},(_,i)=>`<path d="M0-45v${i%3||i===9?4:8}" transform="rotate(${i*30})"/>`).join('');
+const turn=(c,a)=>$('.clock '+c).setAttribute('transform',`rotate(${a})`),tick=()=>{const d=new Date(),s=d.getSeconds(),m=d.getMinutes()+s/60;turn('.sec',s*6);turn('.min',m*6);turn('.hour',(d.getHours()%12+m/60)*30)};
+tick();setInterval(tick,1000);
+/* the toys: a mouse can drag them, a click or tap spins them */
+for(const s of document.querySelectorAll('.toys svg')){let from=null,x=0,y=0,far=0;
+  s.onpointerdown=e=>{far=0;if(e.pointerType!=='mouse'||e.button)return;e.preventDefault();from=[e.clientX-x,e.clientY-y,e.clientX,e.clientY];s.setPointerCapture(e.pointerId);s.classList.add('held')};
+  s.onpointermove=e=>{if(!from)return;x=e.clientX-from[0];y=e.clientY-from[1];far=Math.max(far,Math.hypot(e.clientX-from[2],e.clientY-from[3]));s.style.setProperty('--dx',x+'px');s.style.setProperty('--dy',y+'px')};
+  s.onpointerup=s.onpointercancel=()=>{from=null;s.classList.remove('held')};
+  s.onclick=()=>{if(far<6&&!calm)s.animate([{rotate:'0deg'},{rotate:'360deg'}],{duration:700,easing:'cubic-bezier(.3,1.5,.5,1)'})}}
+/* the chart: opening price, closing price, for each candle; then the height of each stack of blocks */
+{const c=[[70,96],[96,82],[82,118],[118,104],[104,140],[140,122],[122,98],[98,134],[134,160],[160,142],[142,176],[176,150],[150,128],[128,158],[158,188]],w=1280/30,tint=['#e6ff8f','#8af0e0','#7aa2ff','#ffffff'];
+let h='';c.forEach(([a,b],i)=>{const x=i*w+9,top=260-Math.max(a,b),tall=Math.abs(a-b);h+=`<g class="candle" style="--i:${i}"><path class="wick" d="M${x+13} ${top-14}V${top+tall+14}"/><rect class="${b>a?'up':'down'}" x="${x}" y="${top}" width="26" height="${tall}"/></g>`});
+h+='<path class="close" d="M640 10V256"/>';
+[4,2,5,3,1,4,6,3,2,5,3,4,2,5,3].forEach((n,i)=>{let g='';for(let k=0;k<n;k++)g+=`<rect x="${647+i*w}" y="${260-(k+1)*36}" width="34" height="34" fill="${tint[(i*3+k*k+k)%4]}"/>`;h+=`<g class="col" style="--i:${i}">${g}</g>`});$('.chart').innerHTML=h}
+/* the stars: across, down, size */
+$('.stars').innerHTML=[[6,7,26],[22,4,14],[38,10,20],[54,5,28],[67,12,16],[10,93,18],[27,88,28],[45,95,15],[61,89,22],[78,94,30],[93,87,18]].map(([x,y,s],i)=>`<i style="left:${x}%;top:${y}%;--s:${s}px;--time:${1.6+i%4*.7}s;animation-delay:-${i*.6}s"></i>`).join('');
+
+
+flags();
+if(!calm){
+  /* opening: the clock drops in, the city rises and the name lands letter by letter */
+  if(!spot&&!root.classList.contains('reading')){const ease='cubic-bezier(.2,1.3,.4,1)';
+    [...orbs,clock].forEach(o=>o.animate([{translate:'0 -75vh'},{translate:'0 0'}],{duration:1000,easing:'cubic-bezier(.2,.9,.3,1)',fill:'backwards'}));
+    $('.city').animate([{translate:'0 100%'},{translate:'0 0'}],{duration:1000,delay:250,easing:'cubic-bezier(.2,.9,.3,1)',fill:'backwards'});
+    document.querySelectorAll('.name .word i').forEach((c,i)=>c.animate([{translate:'0 .7em',opacity:0,rotate:'9deg'},{translate:'0 0',opacity:1,rotate:'0deg'}],{duration:700,delay:380+i*38,easing:ease,fill:'backwards'}));
+    $('.name p').animate([{opacity:0},{opacity:1}],{duration:600,delay:1150,fill:'backwards'})}
+  /* a letter hops when the mouse touches it */
+  for(const c of document.querySelectorAll('.word i'))c.onpointerenter=e=>{if(e.pointerType!=='mouse'||c.busy)return;c.busy=true;c.animate([{translate:'0 0',rotate:'0deg'},{translate:'0 -.17em',rotate:'-5deg',offset:.35},{translate:'0 .03em',rotate:'2deg',offset:.75},{translate:'0 0',rotate:'0deg'}],{duration:560,easing:'ease-out'}).onfinish=()=>c.busy=false};
+  /* the scene follows the mouse */
+  addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||spot===end)return;for(const s of [stage,slides[0],slides[1]]){s.style.setProperty('--mx',(e.clientX/innerWidth*2-1).toFixed(2));s.style.setProperty('--my',(e.clientY/innerHeight*2-1).toFixed(2))}},{passive:true});
+  /* a click or tap on an open spot pops a few pixels */
+  track.addEventListener('click',e=>{if(spot===end||e.target.closest('a,button,.toys svg'))return;
+    for(let i=0;i<12;i++){const p=document.createElement('i'),a=i/12*Math.PI*2+Math.random()*.4,far=50+Math.random()*70;p.className='pop';p.style.cssText=`left:${e.clientX-5}px;top:${e.clientY-5}px;background:${['#e6ff8f','#ffffff','#2f6fee','#ffcb3d'][i%4]}`;document.body.append(p);
+      p.animate([{transform:'none',opacity:1},{transform:`translate(${Math.cos(a)*far}px,${Math.sin(a)*far-24}px) rotate(120deg)`,opacity:1,offset:.6},{transform:`translate(${Math.cos(a)*far*1.15}px,${Math.sin(a)*far+36}px) rotate(200deg) scale(.2)`,opacity:0}],{duration:800,easing:'cubic-bezier(.1,.7,.4,1)'}).onfinish=()=>p.remove()}})}
+}
+</script>
+</body>
+</html>
