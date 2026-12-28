@@ -511,7 +511,7 @@ $('#back').onclick=()=>step(-1);$('#fwd').onclick=()=>step();
 $('#auto').onclick=()=>{auto=!auto;flags();if(auto)step()};
 /* legal pages. Put the public email address here and it appears on all of them */
 const CONTACT='';
-document.querySelectorAll('.contact').forEach(p=>{if(CONTACT){p.textContent='Questions and requests: '+CONTACT;return}p.innerHTML='Questions and requests: <a href="https://github.com/kash-debug5/studio/issues" target="_blank" rel="noopener">write to me on GitHub</a>. Anyone can read what is posted there, so please leave out private details.'});
+document.querySelectorAll('.contact').forEach(p=>{if(CONTACT){p.textContent='Questions and requests: '+CONTACT;return}p.innerHTML='Questions and requests: <a href="https://github.com/theafterhoursstudio/theafterhoursstudio.github.io/issues" target="_blank" rel="noopener">write to me on GitHub</a>. Anyone can read what is posted there, so please leave out private details.'});
 const papers=$('#papers'),sheets=[...papers.querySelectorAll('article')];
 const wins=[...document.querySelectorAll('.win')],mark=(nav,p)=>nav.querySelectorAll('a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 /* the general pages list every project that has its own window */
